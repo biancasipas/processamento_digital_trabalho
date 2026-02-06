@@ -1,0 +1,6 @@
+ground_truth_24mp_pictures/
+high_res_24mp_reconstructed_pictures/
+low_res_6mp_pictures/
+models/
+Archive/
+*.pptx
